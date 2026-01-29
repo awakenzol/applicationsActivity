@@ -1,0 +1,31 @@
+ li {
+    margin: 0 auto;
+ }
+
+ p {
+  margin: 0;
+  padding: 0;
+ }
+ 
+ ul {
+  margin: 0;
+  padding: 0;
+ }
+
+ h2 {
+   margin: 0;
+ }
+
+ body {
+ font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+ background-repeat: no-repeat;
+ background-color: #0e0e0e;
+;
+  /* background-image: linear-gradient(to right bottom, #373859, #514e75, #6c6692, #897eb0, #a897cf);  */
+  
+ }
+
+h2 {
+  color: white;
+}

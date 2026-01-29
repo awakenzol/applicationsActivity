@@ -1,0 +1,13 @@
+h1{
+    margin: 0;
+}
+.applicationLeftBlocks {
+    width: 10%;
+    height: 15%;
+    padding: 15px;
+   background: #7A63FC;
+}
+
+.fastDeals {
+    text-align: center;
+}

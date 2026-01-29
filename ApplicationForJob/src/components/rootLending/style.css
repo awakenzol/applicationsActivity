@@ -1,0 +1,32 @@
+.container {
+    width: 70%;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+h2 {
+    text-align: center;
+     margin-bottom: 20px;
+}
+
+
+
+
+
+
+
+
+
+.usersHeadElement{
+padding: 15px;
+color: #fff;
+width: 20%;
+border-left: 1px solid #575757;
+margin: 0;
+}
+

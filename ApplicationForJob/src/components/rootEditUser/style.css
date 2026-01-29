@@ -1,0 +1,118 @@
+
+.container {
+    width: 70%;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+h2 {
+    text-align: center;
+     margin-bottom: 20px;
+}
+.usersInfo {
+    display: flex;
+    flex-direction: row;
+}
+
+.usersBlock {
+    margin: 0 auto;
+    text-align: center;
+     
+}
+
+.usersInfoLiEl {
+    
+    padding: 15px;
+    color: #fff;
+    border: 1px solid #575757;
+    border-right: none;
+}
+
+
+
+.usersInfoLiEl:last-child {
+  background-color: #0e0e0e;
+  border: none;
+  text-align: left;
+  display: flex;
+}
+
+.usersHead {
+    display: flex;
+    flex-direction: row;
+    
+    
+}
+
+.usersHeadElement{
+padding: 15px;
+color: #fff;
+width: 152.01px;
+border-left: 1px solid #575757;
+margin: 0;
+}
+
+.usersHeadElement:last-child {
+    border-right: 1px solid #575757;
+        background-color: #1a1a1a;
+}
+
+.usersInfoLiEl:nth-child(7) {
+     border-right: 1px solid #575757;
+}
+
+.usersHead .usersHeadElement {
+   background-color: #1a1a1a;
+}
+
+.editBtn {
+    cursor: pointer;
+    background-color: inherit;
+}
+
+.editBtn svg:hover {
+    fill: #7a63fc;
+    
+}
+
+.editBtn svg {
+fill:rgb(131, 131, 131);
+}
+
+.deleteBtn {
+    background-color: inherit;
+    cursor: pointer;
+}
+
+.deleteBtn svg {
+    fill: rgb(131, 131, 131);
+}
+
+.deleteBtn svg:hover {
+    fill: #ff4b4b;
+}
+
+.confirmBtn {
+    margin-top: 15px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    padding: 15px;
+    margin-right: 10px;
+    background-color: #131313;
+}
+
+.confirmBtn:hover{
+    background-color: #1d1d1d;
+     box-shadow: 0 0 5px  #888888;
+}
+
+input {
+    border-radius: 1px;
+    
+}
+

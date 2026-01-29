@@ -1,0 +1,80 @@
+.application {
+    padding: 15px;
+    width: 1200px;
+}
+
+.applicationCard {
+   
+    display: flex;
+    flex-wrap: wrap;
+    border-radius: 10px;
+    
+
+
+}
+
+.applicationCard li:last-child {
+   width: 100%;
+   text-align: center;
+  
+    background-color: #575757;
+    height: 80px;
+    border: 2px solid #7a63fc;
+    border-top: none;
+    
+}
+
+
+.applicationCard li:not(:last-child) {
+    width: 17%;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    background-color: #4d4d4d;
+    margin-bottom: 10px;
+}
+
+.applicationCard p {
+    font-size: 12px;
+    font-weight: 500;
+    color: #fff;
+}
+
+
+.comment {
+    background-color: #7a63fc;
+}
+
+.userInfo{
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.userInfo span {
+    display: flex;
+}
+
+.userInfo strong:first-child {
+    margin-right: 5px;
+}
+
+.cardBox {
+    
+    background-color: rgb(26, 26, 26);
+    margin-bottom: 15px;
+    border-radius: 10px;
+    
+ box-shadow: 0 1px 5px  #272052, 0 1px 2px  #7a63fc;
+}
+
+.numberBlock {
+    width: 10%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.test {
+    color: #fff;
+}

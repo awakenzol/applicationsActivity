@@ -1,0 +1,26 @@
+.fastDeals {
+         background: #907fec;
+
+     border-radius: 5px;
+     padding: 10px;
+      margin-bottom: 20px;
+}
+
+.fastDealsList {
+    display: flex;
+    flex-direction: column;
+    
+  
+   
+}
+
+.fastDealsList li {
+    margin-top: 10px;
+}
+
+button {
+    width: 160px;
+    
+    text-align: left;
+    padding: 10px;
+}

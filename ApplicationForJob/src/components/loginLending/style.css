@@ -1,0 +1,59 @@
+.containerForms {
+    width: 1280px;
+  height: 888px;
+    margin: 0 auto;
+    display: flex;
+  
+    flex-direction: column;
+    
+   align-items: center;
+  justify-content: center;
+    
+}
+
+.loginForm {
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+     padding: 30px;
+}
+
+
+.loginInput {
+   z-index: 1;
+   
+   margin-bottom: 20px;
+}
+
+.loginBlock {
+    width: 50%;
+ box-shadow: 0 14px 28px rgba(0,0,0,0.25), 0 10px 10px rgba(0,0,0,0.22);
+    border-radius: 10px;
+    
+    margin: 0 auto;
+}
+
+h4 {
+    color: white;
+    font-size: 20px;
+    font-weight: normal;
+}
+
+.selectRole {
+  display: flex;
+  width: 50%;
+  justify-content: space-between;
+}
+
+.selectRole button{
+  padding: 15px;
+  cursor: pointer;
+  
+}
+
+.root {
+  padding: 15px;
+  opacity: 0;
+}
