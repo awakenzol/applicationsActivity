@@ -20,7 +20,7 @@ function App() {
       
        <LoginHeaderSection/>
       <main>
-{/* <NewApplicationSection/> */}
+
 {tab == 'login' && (
 <LoginLending setTab={setTab} setName={setName} />
 )}
